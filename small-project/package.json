@@ -6,6 +6,8 @@
   "scripts": {
     "start": "node src/index.js",
     "test": "echo \"No tests specified\" && exit 0"
+    ,
+    "hello": "echo Hello, Git!"
   },
   "author": "meet patel",
   "license": "ISC",
